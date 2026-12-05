@@ -1,0 +1,5 @@
+Model,MAE,RMSE,sMAPE (%),PR-AUC,Spike Recall,Arbitrage Profit (EUR),% of Oracle
+Causal_Seasonal_Naive,6.39,9.64,12.23,0.591,0.487,18557.38,42.1
+Causal_Rolling_Ridge,4.58,6.48,8.46,0.68,0.442,28339.17,64.3
+Causal_Rolling_XGBoost_Delta,4.57,6.5,8.38,0.797,0.868,27898.55,63.3
+Causal_Spike_Aware_XGBoost,6.65,9.46,10.7,0.797,0.868,16126.66,36.6
